@@ -1,0 +1,2 @@
+# hiddenStorage
+exe storage
